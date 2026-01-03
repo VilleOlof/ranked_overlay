@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: "Minecraft";
+    src: url("/Minecraft.otf");
+}
+
+@theme {
+    --font-minecraft: "Minecraft", sans-serif
+}
